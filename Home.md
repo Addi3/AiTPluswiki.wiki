@@ -8,7 +8,12 @@ Any info to do with AiT will be on its wiki [Found Here!](https://pavatus.github
 
 
 ------------------
+### Important Notes:
+
 - Requires AiT 1.0.5 and above -> [Download Here](https://modrinth.com/mod/ait/version/1.0.5-1.20.1-release)
+
+- Requires Celectial 2.0 - 1.20-1.20.4 -> [Download Here](https://modrinth.com/mod/celestial/versions?g=1.20.1&l=fabric)
+
 
 ## Credits
 
