@@ -14,19 +14,20 @@ Any info to do with AiT will be on its wiki [Found Here!](https://pavatus.github
 
 - Requires Celectial 2.0 - 1.20-1.20.4 -> [Download Here](https://modrinth.com/mod/celestial/versions?g=1.20.1&l=fabric)
 
+---------
+# Thank you to everyone who has contributed to this mod - Addie
 
 ## Credits
 
-### AIT+ Developer:
+### AiT+ Lead Developer:
 - Addie_Astarr
 
 ### Other:
 - Frooploof - alnicocopper console texture
 - WeStanKrang - flutterwing and fly mobs
 - andromeda - k6 phone booth exterior
-
+--------
 ### AiT Developers:
 - Loqor
 - Duzo
 - Dr. Theo
------------------------
