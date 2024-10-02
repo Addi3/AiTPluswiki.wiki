@@ -8,14 +8,16 @@ Any info to do with AiT will be on its wiki [Found Here!](https://pavatus.github
 
 
 ------------------
-### Important Notes:
+### Required Mods!
 
-- Requires AiT 1.0.5 and above -> [Download Here](https://modrinth.com/mod/ait/version/1.0.5-1.20.1-release)
+- Requires AiT 1.0.6 and above -> [Download Here](https://modrinth.com/mod/ait/version/1.0.5-1.20.1-release)
 
-- Requires Celectial 2.0 - 1.20-1.20.4 -> [Download Here](https://modrinth.com/mod/celestial/versions?g=1.20.1&l=fabric)
+- Requires Celectial 2.0 - 1.20-1.20.2 -> [Download Here](https://modrinth.com/mod/celestial/versions?g=1.20.1&l=fabric)
+
+- Requires Huge Structure Blocks 1.0.9 - 1.20-1.20.4 -> [Download Here](https://modrinth.com/mod/huge-structure-blocks/version/1.0.9)
 
 ---------
-# Thank you to everyone who has contributed to this mod - Addie
+# Thank you to everyone who has contributed to this mod!
 
 ## Credits
 
