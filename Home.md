@@ -28,8 +28,4 @@ Any info to do with AiT will be on its wiki [Found Here!](https://pavatus.github
 - Frooploof - alnicocopper console texture
 - WeStanKrang - flutterwing and fly mobs
 - andromeda - k6 phone booth exterior
---------
-### AiT Developers:
-- Loqor
-- Duzo
-- Dr. Theo
+- [AiT Mod](https://modrinth.com/mod/ait)
