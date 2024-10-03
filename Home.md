@@ -26,6 +26,6 @@ Any info to do with AiT will be on its wiki [Found Here!](https://pavatus.github
 
 ### Other:
 - Frooploof - alnicocopper console texture
-- WeStanKrang - flutterwing and fly mobs
+- WeStanKrang - mobs
 - andromeda - k6 phone booth exterior
 - [AiT Mod](https://modrinth.com/mod/ait)
