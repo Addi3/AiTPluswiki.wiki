@@ -25,11 +25,10 @@
 ## Trenzalorian Stone
 - Just like normal stone, recipes are also the same. Only found on Trenzalore.
 
-IMAGE HERE
-
+![2024-10-03_08 12 30](https://github.com/user-attachments/assets/be56e6e2-7e23-4b38-85cc-3c1a29be8cd3)
 
 ## Candon Wood
 - This is a new wood type, recipes are the same as normal wood types. Only found on Gallifrey.
 
-IMAGE HERE
+![2024-10-03_08 13 27](https://github.com/user-attachments/assets/0e90e749-9e41-4aad-bf1b-34c7c4975f74)
 
