@@ -1,6 +1,3 @@
-## Roundels
-
-***
 
 ## Stained Roundels
 - Includes; all stripped wood blocks, stone bricks, quartz, and polished blackstone!
