@@ -17,7 +17,7 @@
 
 ![371853385-e32ac897-e846-4602-ba70-0d7c151f69fa](https://github.com/user-attachments/assets/635c7f99-4b26-4bd3-9b23-84c315bc6ae2)
 
-## Fish Fingers (shapeless)
+## Fish Fingers (shapeless and can use any cooked fish)
 
 ![371853392-feff8cbb-c204-4b3f-ba9b-6f79b8186530](https://github.com/user-attachments/assets/53dee68d-dc85-48de-9c5f-89d743d9a8b6)
 
