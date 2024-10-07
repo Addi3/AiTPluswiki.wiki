@@ -40,7 +40,7 @@
 ***
 
 ## Dalekanium
-(items crafted the same way as iron / gold, obtained from dalekanium ore, dalek ships, or daleks drops)
+- (items crafted the same way as iron / gold. obtained from dalekanium ore, dalek ships, or daleks drops)
 
 ![2024-10-07_15 08 22](https://github.com/user-attachments/assets/39e78003-b541-4e7f-9ae4-a118ebf236d1)
 
