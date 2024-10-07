@@ -33,3 +33,14 @@
 - (shapeless)
 
 ![371853396-4b6072de-99fd-4086-84a1-e2923fe7ac3c](https://github.com/user-attachments/assets/b7af0ee4-c238-434c-ac35-4319b927b86b)
+
+
+****
+# Other
+***
+
+## Dalekanium
+(items crafted the same way as iron / gold)
+
+![2024-10-07_15 08 22](https://github.com/user-attachments/assets/39e78003-b541-4e7f-9ae4-a118ebf236d1)
+
