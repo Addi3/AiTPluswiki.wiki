@@ -2,6 +2,7 @@
 
 ----------------
 ### Gallifrey
+(if you want gallifrey with the citadel, [click me!](https://modrinth.com/project/ait_plus) and follow the install instructions!)
 
 ![2024-10-03_08 15 04](https://github.com/user-attachments/assets/15bf75af-efb5-4414-917c-df924798a417)
 
