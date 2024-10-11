@@ -1,36 +1,34 @@
 # Foods
 ***
 
-## Jelly Babies
-
-- (replace the dye with the color you want them to be)
+- Jelly Babies
+(replace the dye with the color you want them to be)
 
 ![371853376-f2c03c72-7e84-47ca-a90e-231a992b9acb](https://github.com/user-attachments/assets/e20a3201-e268-4d5e-9de9-957d8f380059)
 
 
-## The Mighty Jelly Babies
-
-- (made with only these jelly baby colors)
+- The Mighty Jelly Babies
+(made with only these jelly baby colors)
 
 ![371853381-4e5275d8-1cc4-46b7-845c-6a23da244f48](https://github.com/user-attachments/assets/36534385-ba1a-4e2f-b3ed-086dda3a1604)
 
 -----
 
-## Custard 
+- Custard 
 
-- (shapeless)
+(shapeless)
 
 ![371853385-e32ac897-e846-4602-ba70-0d7c151f69fa](https://github.com/user-attachments/assets/635c7f99-4b26-4bd3-9b23-84c315bc6ae2)
 
-## Fish Fingers
+- Fish Fingers
 
-- (shapeless and can use any cooked fish)
+(shapeless and can use any cooked fish)
 
 ![371853392-feff8cbb-c204-4b3f-ba9b-6f79b8186530](https://github.com/user-attachments/assets/53dee68d-dc85-48de-9c5f-89d743d9a8b6)
 
-## Fish Fingers And Custard 
+- Fish Fingers And Custard 
 
-- (shapeless)
+(shapeless)
 
 ![371853396-4b6072de-99fd-4086-84a1-e2923fe7ac3c](https://github.com/user-attachments/assets/b7af0ee4-c238-434c-ac35-4319b927b86b)
 
@@ -39,22 +37,22 @@
 # Other
 ***
 
-## Dalekanium
-- (items crafted the same way as iron / gold. obtained from dalekanium ore, dalek ships, or daleks drops)
+- Dalekanium
+(items crafted the same way as iron / gold. obtained from dalekanium ore, dalek ships, or daleks drops)
 
 ![2024-10-07_15 08 22](https://github.com/user-attachments/assets/39e78003-b541-4e7f-9ae4-a118ebf236d1)
 
-## Blueprints
-- Blueprints are used to make tardis blocks such as roundels. The are found in dungeon chests or crafted by putting paper and blue dye into a smithing table. To make the block blueprints, put a blueprint into a stonecutter (will change in the future)
+- Blueprints
+They are used to make tardis blocks such as roundels. The are found in dungeon chests or crafted by putting paper and blue dye into a smithing table. To make the block blueprints, put a blueprint into a stonecutter (will change in the future)
 
 ![bp](https://github.com/user-attachments/assets/9615ddb4-080e-4cea-91a3-f45e05d53c85)
 
-### Recipes
+[Recipes]
 
-= Blueprint
+Blueprint
 
 ![Screenshot 2024-10-11 180330](https://github.com/user-attachments/assets/4bc04a1c-4c26-4a4a-9e6b-333b2a6e4757)
 
-- Blueprints
+Blueprints
 
 ![Screenshot 2024-10-11 180422](https://github.com/user-attachments/assets/fc055f52-ff5e-49ba-9083-04ec413599b0)
