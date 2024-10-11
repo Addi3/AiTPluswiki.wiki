@@ -1,36 +1,3 @@
-## Trenzalorian Stone
-- Just like normal stone, recipes are also the same. Only found on Trenzalore.
-
-![2024-10-03_08 12 30](https://github.com/user-attachments/assets/be56e6e2-7e23-4b38-85cc-3c1a29be8cd3)
-
-
-## Maldor Wood
-- This is a new wood type, recipes are the same as normal wood types. Only found on Gallifrey.
-
-![2024-10-03_08 13 27](https://github.com/user-attachments/assets/0e90e749-9e41-4aad-bf1b-34c7c4975f74)
-
-
-## Thalma Wood
-- This is a new wood type, recipes are the same as normal wood types. Only found on Skaro.
-
-![2024-10-07_15 06 37](https://github.com/user-attachments/assets/c8c14ba2-56f4-435d-a2e4-d868aad4c93b)
-
-
-## Dalekanium
-- This is a new ore found on Skaro. The recipes are the same as iron / gold.
-
-![2024-10-07_15 07 22](https://github.com/user-attachments/assets/4dbc577f-b94e-47cd-9330-046adf7662b5)
-
-
-## Metal Grates
-- These are grates. The stairs, slabs and walls are crafted like any other.
-
-![2024-10-07_15 08 47](https://github.com/user-attachments/assets/ef7543e5-9a71-4c89-a428-4a9580ed1417)
-
-`Recipes` 
-
-![Screenshot 2024-10-07 151855](https://github.com/user-attachments/assets/f419c25d-2e00-4774-a911-e7b2a2d7ff0b)
-
 ----------------
 # Roundels
 
@@ -67,6 +34,64 @@
 - These are based from the roundel seen in the 4th-7ths doctors tardis interior (by the door)
 
 ![2024-10-10_19 53 54](https://github.com/user-attachments/assets/b358de84-7020-4516-99f0-2600f6db1fd3)
+
+-------------------
+# Other
+
+------
+
+## Trenzalorian Stone
+- Just like normal stone, recipes are also the same. Only found on Trenzalore.
+
+![2024-10-03_08 12 30](https://github.com/user-attachments/assets/be56e6e2-7e23-4b38-85cc-3c1a29be8cd3)
+
+
+## Maldor Wood
+- This is a new wood type, recipes are the same as normal wood types. Only found on Gallifrey.
+
+![2024-10-03_08 13 27](https://github.com/user-attachments/assets/0e90e749-9e41-4aad-bf1b-34c7c4975f74)
+
+
+## Thalma Wood
+- This is a new wood type, recipes are the same as normal wood types. Only found on Skaro.
+
+![2024-10-07_15 06 37](https://github.com/user-attachments/assets/c8c14ba2-56f4-435d-a2e4-d868aad4c93b)
+
+
+## Dalekanium
+- This is a new ore found on Skaro. The recipes are the same as iron / gold.
+
+![2024-10-07_15 07 22](https://github.com/user-attachments/assets/4dbc577f-b94e-47cd-9330-046adf7662b5)
+
+
+## Metal Grates
+- These are grates. The stairs, slabs and walls are crafted like any other.
+
+![2024-10-07_15 08 47](https://github.com/user-attachments/assets/ef7543e5-9a71-4c89-a428-4a9580ed1417)
+
+`Recipe` 
+
+![Screenshot 2024-10-07 151855](https://github.com/user-attachments/assets/f419c25d-2e00-4774-a911-e7b2a2d7ff0b)
+
+
+## Statue 
+
+![2024-10-11_23 09 00](https://github.com/user-attachments/assets/afb53cb3-a469-4a97-be7c-f11ef64ec482)
+
+`Recipes` 
+
+![Screenshot 2024-10-11 231231](https://github.com/user-attachments/assets/a2048d12-440c-4b14-b34b-4b76f217e024)
+
+![Screenshot 2024-10-11 231349](https://github.com/user-attachments/assets/d84bc269-4919-4283-b927-a6f18e94080c)
+
+
+## Gramophone
+
+![2024-10-11_23 09 05](https://github.com/user-attachments/assets/d234e7d0-63d7-40bf-94a8-34d45e8d15d1)
+
+`Recipe` 
+
+![Screenshot 2024-10-11 222445](https://github.com/user-attachments/assets/8ce5a2a4-bde1-40c9-99bb-eb9125c97952)
 
 
 
