@@ -48,7 +48,6 @@
 - These are based from the roundel seen in the 1st doctors tardis interior
 
 ![2024-10-07_17 14 17](https://github.com/user-attachments/assets/204c10f2-4a65-4b2f-b8bd-4a1a10a625ae)
-![Screenshot 2024-10-07 171435](https://github.com/user-attachments/assets/4b43238b-70c1-49ba-9d1d-4a6c756a71f4)
 
 
 ## Retro Blocks
