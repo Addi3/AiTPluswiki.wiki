@@ -34,8 +34,10 @@
 ----------------
 # Roundels
 
-`All roundels are made by putting its relevant blueprint into a stonecutter (will change in the future) `
 --------
+
+`All roundels are made by putting its relevant blueprint into a stonecutter (will change in the future)`
+
 
 ## Stained Roundels
 - Includes; all stripped wood blocks, stone bricks, quartz, and polished blackstone!
