@@ -27,7 +27,7 @@
 
 ![2024-10-07_15 08 47](https://github.com/user-attachments/assets/ef7543e5-9a71-4c89-a428-4a9580ed1417)
 
-### Recipes 
+`Recipes` 
 
 ![Screenshot 2024-10-07 151855](https://github.com/user-attachments/assets/f419c25d-2e00-4774-a911-e7b2a2d7ff0b)
 
