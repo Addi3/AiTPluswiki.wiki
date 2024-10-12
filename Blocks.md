@@ -122,7 +122,13 @@
 ## Jukebox Top
 - Can be placed on top of a jukebox (texture will glow with continuity or optifine)
 
-![image](https://github.com/user-attachments/assets/eeaed033-7f57-429d-9da2-18f25f393a0d)
+![image](https://github.com/user-attachments/assets/3b2723bf-73cb-42ca-bc39-5ad2b4010620)
+
+
+- With Continuity / Optifine
+
+![172817451502040343](https://github.com/user-attachments/assets/d3c27d44-e68a-4926-9473-24c776585497)
+
 
 `Recipe` 
 
