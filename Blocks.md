@@ -120,7 +120,7 @@
 
 
 ## Jukebox Top
-- Can be placed on top of a jukebox (texture will glow with shaders)
+- Can be placed on top of a jukebox (texture will glow with continuity or optifine)
 
 ![image](https://github.com/user-attachments/assets/eeaed033-7f57-429d-9da2-18f25f393a0d)
 
