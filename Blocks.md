@@ -117,3 +117,13 @@
 `Recipe` 
 
 ![Screenshot 2024-10-12 181145](https://github.com/user-attachments/assets/cdd64873-56dd-4dd7-ad5a-90f5178cd3ad)
+
+
+## Jukebox Top
+- Can be placed on top of a jukebox
+
+![image](https://github.com/user-attachments/assets/944c2a1f-e552-477c-bf92-fb8b0c3e2bbb)
+
+`Recipe` 
+
+![Screenshot 2024-10-12 202025](https://github.com/user-attachments/assets/cdd4082d-a8f3-4bb0-9575-e7c0b0344400)
