@@ -73,6 +73,11 @@
 
 ![Screenshot 2024-10-07 151855](https://github.com/user-attachments/assets/f419c25d-2e00-4774-a911-e7b2a2d7ff0b)
 
+----------------
+# Décor
+
+--------
+
 
 ## Statue 
 
