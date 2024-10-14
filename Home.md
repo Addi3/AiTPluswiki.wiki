@@ -7,6 +7,10 @@ Here will be the necessary info about the mod!
 Any info to do with AiT will be on its wiki [Found Here!](https://pavatus.github.io/ait-wiki/)
 
 
+
+Any issues with AiT Plus put them here https://github.com/Addi3/AiTPlus/issues with either a screenshot or the latest.log (found in .minecraft/logs)
+
+
 ------------------
 ### Required Mods!
 
