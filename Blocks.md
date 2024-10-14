@@ -145,7 +145,7 @@
 
 
 ## Street Lamp
-- Based on the lights seen in the 8th doctors interior, you can place it on nether brick wall to make it taller (glows with continuity / optifine installed)
+- Based on the lights seen in the 8th doctors interior, you can place it on nether brick wall to make it taller as show in the image (glows with continuity / optifine installed)
 
 ![2024-10-14_19 41 59](https://github.com/user-attachments/assets/5e8f5739-af70-40ed-8ea8-b08170fba698)
 
