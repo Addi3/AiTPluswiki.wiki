@@ -152,3 +152,12 @@
 `Recipe` 
 
 ![Screenshot 2024-10-14 190058](https://github.com/user-attachments/assets/189f5dc1-adf5-4ba7-9b61-5d57db977287)
+
+
+## Seal Of Rassilon
+
+![2024-10-14_20 49 57](https://github.com/user-attachments/assets/347495a6-9c6b-41c7-8f82-763cb8942d6f)
+
+`Recipe` 
+
+![Screenshot 2024-10-14 205032](https://github.com/user-attachments/assets/d5b536ac-a52d-499b-b401-14ab45d578d0)
