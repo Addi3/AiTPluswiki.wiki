@@ -142,3 +142,13 @@
 `Recipe` 
 
 ![Screenshot 2024-10-14 155202](https://github.com/user-attachments/assets/b6cfbe07-205e-4a2a-b883-eeb7421b6130)
+
+
+## Street Lamp
+- Based on the lights seen in the 8th doctors interior, you can place it on nether brick wall to make it taller (glows with continuity / optifine installed)
+
+![2024-10-14_19 00 11](https://github.com/user-attachments/assets/ed061cd1-348d-4778-a5fa-64b85ae97270)
+
+`Recipe` 
+
+![Screenshot 2024-10-14 190058](https://github.com/user-attachments/assets/189f5dc1-adf5-4ba7-9b61-5d57db977287)
