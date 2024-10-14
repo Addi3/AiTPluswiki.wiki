@@ -137,7 +137,7 @@
 
 ## Toyota Bookshelf
 
-![2024-10-14_15 51 40](https://github.com/user-attachments/assets/78091330-ca22-4d84-b7dd-704e24faf259)
+![2024-10-14_20 16 01](https://github.com/user-attachments/assets/9c24e075-dc4d-45fe-ad16-8f6a77afe39e)
 
 `Recipe` 
 
