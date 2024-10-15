@@ -73,6 +73,16 @@
 
 ![Screenshot 2024-10-07 151855](https://github.com/user-attachments/assets/f419c25d-2e00-4774-a911-e7b2a2d7ff0b)
 
+
+## Stone Door
+- The door from the 8ths doctors interior
+
+![2024-10-15_19 53 25](https://github.com/user-attachments/assets/1d339b7e-83f3-43f1-bd09-986f3195e312)
+
+`Recipe` 
+
+![Screenshot 2024-10-15 195510](https://github.com/user-attachments/assets/1ce395b8-3e7d-45c7-abcf-292a512e2c4e)
+
 ----------------
 # Décor
 
