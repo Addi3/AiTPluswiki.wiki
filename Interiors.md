@@ -1,5 +1,5 @@
 ## Retro
-- This is based on the tardis seen in the 4th-7th doctors eras
+- This is based on the tardis seen in the 4th-7th doctor eras
 
 ![retro](https://github.com/user-attachments/assets/40bf3ee5-1860-46d7-b2b7-79ef67543c14)
 
