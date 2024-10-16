@@ -41,6 +41,12 @@
 
 ![2024-10-15_23 41 12](https://github.com/user-attachments/assets/7cd48e00-4866-49bc-b184-c8de2de53bac)
 
+
+## Blow-up Roundel Blocks
+- These are based from the roundel seen in the 1st-3rd doctors tardis interior
+
+![2024-10-16_17 02 27](https://github.com/user-attachments/assets/9f9a469d-bbc1-4751-9a13-76dac8640fe5)
+
 -------------------
 # Other
 
