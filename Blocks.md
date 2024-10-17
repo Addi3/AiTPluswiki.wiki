@@ -192,3 +192,12 @@
 `Recipe` 
 
 ![Screenshot 2024-10-16 214407](https://github.com/user-attachments/assets/c2975c51-869b-46b9-8c3d-44ef228cbc2f)
+
+
+## Office Chair
+
+![2024-10-17_16 20 12](https://github.com/user-attachments/assets/e8ff2033-7f4a-43fb-878f-d32518f57420)
+
+`Recipe` 
+
+![Screenshot 2024-10-17 162452](https://github.com/user-attachments/assets/9ccc4654-cc99-419f-8aa7-2cf38a0c3448)
