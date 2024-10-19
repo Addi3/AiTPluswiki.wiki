@@ -19,7 +19,7 @@
 ---------
 ### Skaro
 
-- The home planet of the Daleks, it contains poisoned and eroded land but some plants can still be found on the planet.
+- The home planet of the Daleks, it contains poisoned and eroded land but some plants can still be found on there.
 
 ![2024-10-07_15 27 05](https://github.com/user-attachments/assets/3c701665-a929-4153-885b-ac4830955f53)
 
