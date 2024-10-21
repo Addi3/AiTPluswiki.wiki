@@ -12,6 +12,12 @@
 ![371853491-70e8db25-0128-4997-839e-3f48ff956597](https://github.com/user-attachments/assets/a0e965dd-57bd-47e1-82fd-cacb2f40ed9f)
 
 
+## Stripped Roundels
+- Includes; all stripped wood blocks, and some special roundels from a specific tardis!
+
+![2024-10-21_22 35 06](https://github.com/user-attachments/assets/546e2816-d8dd-4ed9-8c74-ce6b6ed24e9b)
+
+
 ## LED Roundels
 - Activate with redstone to change the color
 
