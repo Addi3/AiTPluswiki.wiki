@@ -118,3 +118,12 @@ Blueprints
 `Recipe`
 
 ![Screenshot 2024-10-22 145245](https://github.com/user-attachments/assets/72f21d07-c6d6-40e3-b6bd-e613336101c1)
+
+
+### Recorder
+
+![a](https://github.com/user-attachments/assets/131d10ee-aeef-4177-8bbc-948acfd5c7ab)
+
+`Recipe`
+
+![Screenshot 2024-10-22 165102](https://github.com/user-attachments/assets/6f237b85-4c98-4f8c-a52a-6384136ffbec)
