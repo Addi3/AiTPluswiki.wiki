@@ -62,3 +62,29 @@ Blueprint
 Blueprints
 
 ![Screenshot 2024-10-11 180422](https://github.com/user-attachments/assets/fc055f52-ff5e-49ba-9083-04ec413599b0)
+
+
+****
+# Cosmetics
+***
+
+### Scarf
+
+![scarf](https://github.com/user-attachments/assets/f1a12539-7fac-4a23-9443-6f4792a8dcea)
+
+`Recipe`
+
+(any wool)
+
+![Screenshot 2024-10-22 013820](https://github.com/user-attachments/assets/48356ca8-849e-4390-a6f2-0b9b7de75662)
+
+
+### Red Scarf
+
+![scarfred](https://github.com/user-attachments/assets/39ce2a85-5319-4517-9ecb-a47868e3e4e9)
+
+`Recipe`
+
+(shapeless)
+
+![Screenshot 2024-10-22 013841](https://github.com/user-attachments/assets/2b679a0c-2f79-4956-90cc-ad5c914bc091)
