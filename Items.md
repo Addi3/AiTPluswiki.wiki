@@ -88,3 +88,15 @@ Blueprints
 (shapeless)
 
 ![Screenshot 2024-10-22 013841](https://github.com/user-attachments/assets/2b679a0c-2f79-4956-90cc-ad5c914bc091)
+
+
+### Bowties
+(all the colors of bowties are the same as the wool colors)
+
+![2024-10-22_02 42 47](https://github.com/user-attachments/assets/10c5d7d6-6076-4c4c-922d-e4ce5c3606c2)
+
+`Recipes`
+
+(all recipes are the same, just replace the wool color with the color of bowtie you want)
+
+![Screenshot 2024-10-22 025803](https://github.com/user-attachments/assets/1be1a212-f673-43e1-b2a2-86c258a1e60c)
