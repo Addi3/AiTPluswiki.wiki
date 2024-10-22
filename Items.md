@@ -90,6 +90,15 @@ Blueprints
 ![Screenshot 2024-10-22 013841](https://github.com/user-attachments/assets/2b679a0c-2f79-4956-90cc-ad5c914bc091)
 
 
+### Rainbow Scarf
+
+![rs](https://github.com/user-attachments/assets/405c35f5-c48d-44d5-8854-7d46967d9f80)
+
+`Recipe`
+
+![Screenshot 2024-10-22 152612](https://github.com/user-attachments/assets/7204f16c-f6cf-46f7-82ed-5f0933b4dba6)
+
+
 ### Bowties
 (all the colors of bowties are the same as the wool colors)
 
@@ -100,3 +109,12 @@ Blueprints
 (all recipes are the same, just replace the wool color with the color of bowtie you want)
 
 ![Screenshot 2024-10-22 025803](https://github.com/user-attachments/assets/1be1a212-f673-43e1-b2a2-86c258a1e60c)
+
+
+### Celery
+
+![celery](https://github.com/user-attachments/assets/ac9e5d73-10a3-417b-b561-acb8f3610bbe)
+
+`Recipe`
+
+![Screenshot 2024-10-22 145245](https://github.com/user-attachments/assets/72f21d07-c6d6-40e3-b6bd-e613336101c1)
