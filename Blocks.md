@@ -83,9 +83,9 @@
 
 
 ## Metal Grates
-- These are grates. The stairs, slabs and walls are crafted like any other.
+- These are grates. The stairs, slabs, walls and trapdoor are crafted like any other.
 
-![2024-10-07_15 08 47](https://github.com/user-attachments/assets/ef7543e5-9a71-4c89-a428-4a9580ed1417)
+![2024-10-24_20 09 43](https://github.com/user-attachments/assets/b281c4c2-145b-489f-9339-f6c7f10fb2fb)
 
 `Recipe` 
 
