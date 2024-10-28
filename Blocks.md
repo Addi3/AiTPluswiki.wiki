@@ -18,6 +18,12 @@
 ![2024-10-21_22 35 06](https://github.com/user-attachments/assets/546e2816-d8dd-4ed9-8c74-ce6b6ed24e9b)
 
 
+## Led Roundels
+- Colors are; white, black, gray, red, yellow, orange, green, blue, cyan, purple, pink
+
+![2024-10-28_22 56 18](https://github.com/user-attachments/assets/fa006da7-bb61-4c53-ae4b-124bb3fae903)
+
+
 ## Brachacki Blocks
 - These are based from the roundel seen in the 1st doctors tardis interior
 
