@@ -18,12 +18,6 @@
 ![2024-10-21_22 35 06](https://github.com/user-attachments/assets/546e2816-d8dd-4ed9-8c74-ce6b6ed24e9b)
 
 
-## LED Roundels
-- Activate with redstone to change the color
-
-![371853507-23b172d0-bea7-4698-908f-5573b38f85ee](https://github.com/user-attachments/assets/628d25da-5c1a-49b3-81b3-985332a68ae4)
-
-
 ## Brachacki Blocks
 - These are based from the roundel seen in the 1st doctors tardis interior
 
