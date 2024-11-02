@@ -1,4 +1,8 @@
 ## Here are things I will NEVER add to AiTPlus
+-----------------
+
+### No I will not be bribed to break these rules and they will not be bent for people I personally know
+-----------------
 
 - Vortex Manipulator: Use AiT's tardises.
 
