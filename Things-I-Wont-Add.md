@@ -2,9 +2,7 @@
 
 - Vortex Manipulator: Use AiT's tardises.
 
-- Tardises: This is an addon for a mod that already has that stuff (this doesn't apply to adding new tardises to AiT).
-
-- Sonics: This is an addon for a mod that already has that stuff (this doesn't apply to adding new sonics to AiT).
+- Stuff Already In AiT: This is an addon for a mod and that would be pointless (this applies for stuff that is planned to be added to AiT also)
 
 - Donator Exclusive Content / Payed For Content: This isn't fair on people who can't afford  / don't want to donate to me. This also breaks [Minecraft's eula](https://www.minecraft.net/en-us/eula) under section 'Using Mods' Paragraph 2 (this doesn't apply to donators getting beta access as the mods releases are publicly available).
 
