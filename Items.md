@@ -48,6 +48,12 @@
 
 ![2024-10-07_15 08 22](https://github.com/user-attachments/assets/39e78003-b541-4e7f-9ae4-a118ebf236d1)
 
+
+## Ruby
+- Obtained from Ruby ore
+
+![2024-11-06_20 12 03](https://github.com/user-attachments/assets/8ade04c8-fc08-4745-8fec-f95442b5e6d9)
+
 ### Blueprints
 They are used to make tardis blocks such as roundels. They are found in dungeon chests or crafted by putting paper and blue dye into a smithing table. To make the block blueprints, put a blueprint into a stonecutter (will change in the future).
 
