@@ -41,17 +41,6 @@
 ![image](https://github.com/user-attachments/assets/c90237ff-d975-4b3f-967b-749b95c8bef7)
 
 ----------
-## Toywardian
-
-- Phonebooth
-
-![image](https://github.com/user-attachments/assets/01b54fe4-49bc-4689-b67e-e7c21b439fb6)
-
-- Policebox
-
-![image](https://github.com/user-attachments/assets/09959858-b982-4221-9cc9-c9864f99a80c)
-
-----------
 ## Bookshelfs
 
 - Oak
