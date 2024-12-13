@@ -32,5 +32,4 @@ Any issues with AiT Plus put them here https://github.com/Addi3/aitplus_repo/iss
 - Frooploof - alnicocopper console texture
 - WeStanKrang - mobs on gallifrey
 - andromeda - k6 phone booth exterior
-- Do7 - toywardian exteriors
 - [AiT Mod](https://modrinth.com/mod/ait)
