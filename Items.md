@@ -48,11 +48,7 @@
 
 ![2024-10-07_15 08 22](https://github.com/user-attachments/assets/39e78003-b541-4e7f-9ae4-a118ebf236d1)
 
-
-## Ruby
-- Obtained from Ruby ore
-
-![2024-11-06_20 12 03](https://github.com/user-attachments/assets/8ade04c8-fc08-4745-8fec-f95442b5e6d9)
+-----
 
 ### Blueprints
 They are used to make tardis blocks such as roundels. They are found in dungeon chests or crafted by putting paper and blue dye into a smithing table. To make the block blueprints, put a blueprint into a stonecutter (will change in the future).
@@ -69,10 +65,21 @@ Blueprints
 
 ![Screenshot 2024-10-11 180422](https://github.com/user-attachments/assets/fc055f52-ff5e-49ba-9083-04ec413599b0)
 
+-----
+
+### Kerblam Delivery Pad
+This is used to summon a Kerblam Man (this is a one use item).
+
+![kdp](https://github.com/user-attachments/assets/783c2366-6ca0-4a77-bd8b-efbc74c477e1)
+
+`Recipe`
+
+![Screenshot 2024-12-14 224515](https://github.com/user-attachments/assets/552ed33d-f4dc-4d09-83df-94925a5dd6ca)
 
 ****
 # Cosmetics
 ***
+-----
 
 ### Scarf
 
@@ -84,6 +91,7 @@ Blueprints
 
 ![Screenshot 2024-10-22 013820](https://github.com/user-attachments/assets/48356ca8-849e-4390-a6f2-0b9b7de75662)
 
+-----
 
 ### Red Scarf
 
@@ -95,6 +103,7 @@ Blueprints
 
 ![Screenshot 2024-10-22 013841](https://github.com/user-attachments/assets/2b679a0c-2f79-4956-90cc-ad5c914bc091)
 
+-----
 
 ### Rainbow Scarf
 
@@ -104,6 +113,7 @@ Blueprints
 
 ![Screenshot 2024-10-22 152612](https://github.com/user-attachments/assets/7204f16c-f6cf-46f7-82ed-5f0933b4dba6)
 
+-----
 
 ### Bowties
 (all the colors of bowties are the same as the wool colors)
@@ -116,6 +126,7 @@ Blueprints
 
 ![Screenshot 2024-10-22 025803](https://github.com/user-attachments/assets/1be1a212-f673-43e1-b2a2-86c258a1e60c)
 
+-----
 
 ### Celery
 
@@ -125,6 +136,7 @@ Blueprints
 
 ![Screenshot 2024-10-22 145245](https://github.com/user-attachments/assets/72f21d07-c6d6-40e3-b6bd-e613336101c1)
 
+-----
 
 ### Recorder
 
@@ -133,3 +145,23 @@ Blueprints
 `Recipe`
 
 ![Screenshot 2024-10-22 165102](https://github.com/user-attachments/assets/6f237b85-4c98-4f8c-a52a-6384136ffbec)
+
+-----
+
+### 3D Glasses
+
+![3d](https://github.com/user-attachments/assets/1e098d40-00fb-41fb-9da5-e5250a391921)
+
+`Recipe`
+
+![Screenshot 2024-12-14 224757](https://github.com/user-attachments/assets/e990e534-3a7e-4cbc-816f-af7089c6563c)
+
+-----
+
+### Glasses
+
+![glasses](https://github.com/user-attachments/assets/41011b35-7fb7-4d8e-ab2f-9de05ff395c1)
+
+`Recipe`
+
+![Screenshot 2024-12-14 224739](https://github.com/user-attachments/assets/9ef3b881-89f2-4870-b4d4-ce0b44671e70)
