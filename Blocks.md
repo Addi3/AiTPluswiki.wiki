@@ -81,12 +81,6 @@
 
 ![2024-10-07_15 07 22](https://github.com/user-attachments/assets/4dbc577f-b94e-47cd-9330-046adf7662b5)
 
-
-## Ruby
-- This is a new ore in: Frozen Peaks, Jagged Peaks, Stone Peaks from y= 0 - 64. The recipes are the same emerald
-
-![2024-11-06_20 12 07](https://github.com/user-attachments/assets/0ece27ab-cbed-40b4-8c24-e36c8ee4c7f6)
-
 ## Metal Grates
 - These are grates. The stairs, slabs, walls and trapdoor are crafted like any other.
 
@@ -105,6 +99,12 @@
 `Recipe` 
 
 ![Screenshot 2024-10-15 195510](https://github.com/user-attachments/assets/1ce395b8-3e7d-45c7-abcf-292a512e2c4e)
+
+
+## Kerblam Box
+- This box can drop a random assortment of items from cosmetics to seats when broken (in survival). It is obtained by summoning a Kerblam Man with a [Kerblam Delivery Pad](https://github.com/Addi3/AiTPluswiki/wiki/Items#kerblam-delivery-pad)
+
+![2024-12-14_22 52 46](https://github.com/user-attachments/assets/842b7a6b-8e93-4d3a-8cea-25e74422d647)
 
 ----------------
 # Décor
