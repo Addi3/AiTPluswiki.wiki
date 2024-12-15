@@ -24,15 +24,15 @@ Pink
 
 ### Sonic Lipstick
 
-![371853328-611ec5ce-4198-4160-acdd-b06ed84e3ebc](https://github.com/user-attachments/assets/e774b7ec-a098-4863-ba3d-2dd425cc3004)
+![4](https://github.com/user-attachments/assets/95c98d27-2d7d-426c-a2df-3d6e518ecb6f)
 
 ### Classic Retro
 
-![371853332-3e3c5651-54f1-4bd5-bbed-fdbfddd45ce7](https://github.com/user-attachments/assets/06c147cc-c58f-4407-9a5a-d6a7f9fb6f33)
+![2](https://github.com/user-attachments/assets/c79819ed-6d52-4deb-bb83-cd39122f35eb)
 
 ### Retro
 
-![371853335-8940d286-b262-4ceb-a1a7-cc5651aea06d](https://github.com/user-attachments/assets/2b68055c-663a-4f10-a0f6-1131191fd65c)
+![inactive](https://github.com/user-attachments/assets/298d1d44-8ff1-4ca7-a49f-e8cb226aa6a6)
 
 ### Cane
 
@@ -40,5 +40,4 @@ Pink
 
 ### Dark Eyes
 
-![darkeyes](https://github.com/user-attachments/assets/177cd615-bd9f-4671-b2a0-8e699534c0de)
-
+![3](https://github.com/user-attachments/assets/6e968467-0aa3-48b3-a5ab-844827e4ab48)
