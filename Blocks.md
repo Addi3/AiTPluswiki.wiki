@@ -102,7 +102,7 @@
 
 
 ## Kerblam Box
-- This box can drop a random assortment of items from cosmetics to seats when broken (in survival). It is obtained by summoning a Kerblam Man with a [Kerblam Delivery Pad](https://github.com/Addi3/AiTPluswiki/wiki/Items#kerblam-delivery-pad)
+- This box can drop a random assortment of items from cosmetics to seats when broken (in survival). It is obtained by summoning a Kerblam Man with a [Kerblam Delivery Pad](https://github.com/Addi3/AiTPluswiki/wiki/Items#kerblam-delivery-pad).
 
 ![2024-12-14_22 52 46](https://github.com/user-attachments/assets/842b7a6b-8e93-4d3a-8cea-25e74422d647)
 
@@ -113,15 +113,15 @@
 
 
 ## Statue 
+- Right click with a pickaxe to change what it looks like.
 
-![2024-10-11_23 09 00](https://github.com/user-attachments/assets/afb53cb3-a469-4a97-be7c-f11ef64ec482)
+![2024-12-19_15 55 17](https://github.com/user-attachments/assets/4f906061-482c-4069-99f9-5fa6c2c235cc)
 
 `Recipes` 
 
-![Screenshot 2024-10-11 231231](https://github.com/user-attachments/assets/a2048d12-440c-4b14-b34b-4b76f217e024)
+![Screenshot 2024-12-19 155549](https://github.com/user-attachments/assets/6c1148ad-e608-4242-9ca2-6a4b6cc0092c)
 
-![Screenshot 2024-10-11 231349](https://github.com/user-attachments/assets/d84bc269-4919-4283-b927-a6f18e94080c)
-
+![Screenshot 2024-12-19 155629](https://github.com/user-attachments/assets/24716299-a366-4980-9bff-f15395710b1f)
 
 ## Gramophone
 
