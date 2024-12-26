@@ -10,4 +10,12 @@
 ## Weezer
 ![image](https://github.com/user-attachments/assets/c3e43c91-9d32-4f69-851a-fd161c9cb714)
 
+-----------------
+## Galaxy
+![image](https://github.com/user-attachments/assets/350c65aa-622a-42f8-a85a-e44e593d0571)
+
+-----------------
+## Waves
+![image](https://github.com/user-attachments/assets/5dae94ed-c6f2-4912-85a6-f448d31dcc75)
+
 
