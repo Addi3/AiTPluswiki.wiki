@@ -33,4 +33,5 @@ Any issues with AiT Plus put them here https://github.com/Addi3/aitplus_repo/iss
 - WeStanKrang - mobs on gallifrey
 - andromeda - k6 phone booth exterior
 - trerrtury - weezer vortex texture
+- ouroborosgames - waves and galaxy vortex textures
 - [AiT Mod](https://modrinth.com/mod/ait)
