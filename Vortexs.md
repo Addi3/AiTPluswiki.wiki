@@ -8,7 +8,7 @@
 
 -----------------
 ## Weezer
-![image](https://github.com/user-attachments/assets/c3e43c91-9d32-4f69-851a-fd161c9cb714)
+![image](https://github.com/user-attachments/assets/256b67eb-0113-410a-b94d-e4cc86fe5798)
 
 -----------------
 ## Galaxy
