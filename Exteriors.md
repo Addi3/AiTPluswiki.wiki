@@ -41,17 +41,6 @@
 ![image](https://github.com/user-attachments/assets/c90237ff-d975-4b3f-967b-749b95c8bef7)
 
 ----------
-## Bookshelfs
-
-- Oak
-
-![image](https://github.com/user-attachments/assets/6e7ee182-0ae3-424c-bfc7-acfbaabd3058)
-
-- Dark Oak
-
-![image](https://github.com/user-attachments/assets/79da340f-52cc-4df9-a38b-6821cc0628ec)
-
-----------
 ## Sidrat
 
 - Green
